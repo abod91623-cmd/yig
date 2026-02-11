@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>متجري</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f6fa;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #111;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 22px;
+      font-weight: bold;
+    }
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 15px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+    .card h3 {
+      margin: 10px 0;
+    }
+    .price {
+      color: #27ae60;
+      font-size: 18px;
+      margin: 10px 0;
+      font-weight: bold;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 20px;
+      background: #0088cc;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    .btn:hover {
+      background: #006fa8;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      color: #777;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  🛒 متجر الألعاب
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h3>Xbox Game Pass</h3>
+    <p>اشتراك ألعاب لأكثر من 300 لعبة</p>
+    <div class="price">20 ريال</div>
+    <a class="btn" href="https://t.me/aa5c_q?text=ابغى%20اطلب%20Xbox%20Game%20Pass" target="_blank">
+      اطلب الآن
+    </a>
+  </div>
+
+  <div class="card">
+    <h3>PlayStation Plus</h3>
+    <p>اشتراك أونلاين + ألعاب شهرية</p>
+    <div class="price">25 ريال</div>
+    <a class="btn" href="https://t.me/aa5c_q?text=ابغى%20اطلب%20PlayStation%20Plus" target="_blank">
+      اطلب الآن
+    </a>
+  </div>
+
+</div>
+
+<footer>
+  تواصل معنا عبر تيليقرام — @aa5c_q
+</footer>
+
+</body>
+</html>
